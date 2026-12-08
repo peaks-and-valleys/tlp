@@ -50,7 +50,5 @@
   --half-leading: calc((1lh - 1em) / 2);
 
   /* Font */
-  --font-sans:
-    'Plus Jakarta Sans', 'Hiragino Sans', 'Hiragino Kaku Gothic ProN',
-    'Noto Sans JP', 'Noto Sans CJK JP', sans-serif;
+  --font-sans: 'Plus Jakarta Sans', sans-serif;
 }
