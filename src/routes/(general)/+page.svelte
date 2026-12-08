@@ -69,7 +69,7 @@
     <LinkIcons />
   </div>
 
-  <p class="tmp-note">more content coming soon</p>
+  <p class="tmp-note">under construction</p>
 </div>
 
 <style>
@@ -104,5 +104,6 @@
   .tmp-note {
     font-size: var(--text-s);
     color: var(--c-secondary);
+    margin-block-start: var(--spacing-s);
   }
 </style>
