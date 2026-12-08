@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-This is a SvelteKit-based website for "FATAL WOVND", an egocentric platform. The site uses modern web technologies including Svelte 5, TypeScript, CSS, and MDsveX for content management.
+This is a SvelteKit-based website for "FATAL WOVND", an egocentric platform. The site uses modern web technologies including Svelte 5, TypeScript, and CSS.
 
 ## Architecture Overview
 
@@ -20,10 +20,6 @@ This is a SvelteKit-based website for "FATAL WOVND", an egocentric platform. The
 - **Native CSS nesting** is used in both global and scoped styles (no `lang="scss"`)
 - **CSS Variables** for theming and consistent spacing/sizing
 - Responsive design with mobile-first approach
-
-### Content Management
-
-- **MDsveX** is configured (`.svx` is a recognised route extension), but no `.svx` content files currently exist — the site is a single landing page
 
 ### Theming
 
