@@ -45,7 +45,7 @@
         </filter>
         <style>
           .tlp-grind {
-            fill: currentColor;
+            fill: var(--color-text-highlighted);
             stroke-width: 0px;
             filter: url(#displacement);
             will-change: filter;
