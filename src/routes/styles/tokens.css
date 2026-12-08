@@ -1,0 +1,52 @@
+/* ===========================================================
+   Design tokens
+   =========================================================== */
+
+:root {
+  /* Palette: raw values. Reference the semantic tokens below instead. */
+  --gray-100: oklch(0.95 0.002 246);
+  --gray-200: oklch(0.88 0.005 246);
+  --gray-300: oklch(0.81 0.009 246);
+  --gray-900: oklch(0.25 0.006 246);
+  --gray-950: oklch(0.18 0.004 246);
+
+  /* Color */
+  --color-text: var(--gray-100);
+  --color-text-muted: var(--gray-200);
+  --color-text-subtle: var(--gray-300);
+  --color-bg: var(--gray-950);
+  --color-bg-raised: var(--gray-900);
+  --color-accent: var(--gray-100);
+  --color-on-accent: var(--gray-950);
+
+  /* Focus ring */
+  --focus-ring-color: var(--color-accent);
+  --focus-ring-width: 2px;
+  --focus-ring-offset: 2px;
+
+  /* Spacing */
+  --spacing-unit: 0.5rem;
+  --spacing-xxs: var(--spacing-unit);
+  --spacing-xs: calc(var(--spacing-unit) * 1.5);
+  --spacing-s: calc(var(--spacing-unit) * 2);
+  --spacing-m: calc(var(--spacing-unit) * 3);
+  --spacing-l: calc(var(--spacing-unit) * 5);
+  --spacing-xl: calc(var(--spacing-unit) * 8);
+
+  /* Type scale */
+  --text-3xl: calc(1rem * 9 / 5);
+  --text-2xl: calc(1rem * 9 / 6);
+  --text-xl: calc(1rem * 9 / 7);
+  --text-l: calc(1rem * 9 / 8);
+  --text-m: calc(1rem * 9 / 9);
+  --text-s: calc(1rem * 9 / 10);
+  --text-xs: calc(1rem * 9 / 12);
+
+  /* Space above/below glyphs within a line box; resolves per element. */
+  --half-leading: calc((1lh - 1em) / 2);
+
+  /* Font */
+  --font-sans:
+    'Plus Jakarta Sans', 'Hiragino Sans', 'Hiragino Kaku Gothic ProN',
+    'Noto Sans JP', 'Noto Sans CJK JP', sans-serif;
+}

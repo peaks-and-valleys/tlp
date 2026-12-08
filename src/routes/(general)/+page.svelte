@@ -103,7 +103,7 @@
 
   .tmp-note {
     font-size: var(--text-s);
-    color: var(--c-secondary);
+    color: var(--color-text-muted);
     margin-block-start: var(--spacing-s);
   }
 </style>

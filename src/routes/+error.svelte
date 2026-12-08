@@ -85,8 +85,8 @@
   }
 
   button {
-    color: var(--c-secondary);
-    background-color: var(--c-bg-primary);
+    color: var(--color-text-muted);
+    background-color: var(--color-bg);
     border: none;
     text-decoration: underline;
     padding: 0;
@@ -94,9 +94,9 @@
 
     @media (any-hover) {
       &:hover {
-        color: var(--c-ac-primary);
+        color: var(--color-accent);
         text-decoration: underline wavy;
-        text-decoration-color: var(--c-ac-primary);
+        text-decoration-color: var(--color-accent);
       }
     }
   }

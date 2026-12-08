@@ -133,19 +133,14 @@
     padding: var(--spacing-xxs);
     border: none;
     line-height: 0;
-    color: var(--c-secondary);
+    color: var(--color-text-muted);
     background: transparent;
     cursor: pointer;
 
     @media (any-hover) {
       &:hover {
-        color: var(--c-primary);
+        color: var(--color-text);
       }
-    }
-
-    &:focus-visible {
-      outline: 2px solid var(--c-primary);
-      outline-offset: 2px;
     }
 
     .icon {

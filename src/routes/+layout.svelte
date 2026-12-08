@@ -1,7 +1,7 @@
 <script lang="ts">
   import type { Snippet } from 'svelte';
   import type { LayoutData } from './$types';
-  import './styles/app.css';
+  import './styles/index.css';
   import { onNavigate } from '$app/navigation';
 
   let { children }: { data: LayoutData; children: Snippet } = $props();

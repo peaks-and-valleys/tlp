@@ -1,0 +1,8 @@
+/* Layer order: later layers win. Svelte component styles are unlayered,
+   so they override all of these. */
+@layer base, components, utilities;
+
+@import './reset.css' layer(base);
+@import './tokens.css' layer(base);
+@import './base.css' layer(base);
+@import './prose.css' layer(components);
