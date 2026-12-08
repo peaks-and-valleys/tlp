@@ -97,7 +97,7 @@
   .links-wrapper {
     display: flex;
     justify-content: center;
-    margin-block-start: var(--spacing-xl);
+    margin-block-start: var(--spacing-l);
     inline-size: min(48rem, 100%);
   }
 

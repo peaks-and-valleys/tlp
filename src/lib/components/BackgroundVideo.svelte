@@ -130,7 +130,7 @@
     inset-block-end: var(--spacing-s);
     inset-inline-end: var(--spacing-s);
     z-index: 2;
-    padding: var(--spacing-xxs);
+    padding: var(--spacing-2xs);
     border: none;
     line-height: 0;
     color: var(--color-text-muted);

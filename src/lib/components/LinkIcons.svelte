@@ -220,6 +220,7 @@
     flex-wrap: wrap;
     justify-content: center;
     list-style: none;
+    gap: var(--spacing-2xs);
     padding: 0;
     margin: 0;
     line-height: 0;
@@ -227,14 +228,17 @@
     a {
       text-decoration: none;
       display: inline-block;
-      padding: var(--spacing-xxs);
+      padding: var(--spacing-xs);
+      color: var(--color-text-muted);
 
-      &[rel~='external']::after {
-        content: '';
+      @media (any-hover) {
+        &:hover {
+          color: var(--color-text);
+        }
       }
 
       .icon {
-        inline-size: var(--text-3xl);
+        inline-size: var(--text-2xl);
         block-size: 100%;
         stroke-width: 1.5;
       }

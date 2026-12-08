@@ -26,12 +26,13 @@
 
   /* Spacing */
   --spacing-unit: 0.5rem;
-  --spacing-xxs: var(--spacing-unit);
-  --spacing-xs: calc(var(--spacing-unit) * 1.5);
+  --spacing-2xs: calc(var(--spacing-unit) * 0.5);
+  --spacing-xs: var(--spacing-unit);
   --spacing-s: calc(var(--spacing-unit) * 2);
   --spacing-m: calc(var(--spacing-unit) * 3);
   --spacing-l: calc(var(--spacing-unit) * 5);
   --spacing-xl: calc(var(--spacing-unit) * 8);
+  --spacing-2xl: calc(var(--spacing-unit) * 13);
 
   /* Type scale */
   --text-3xl: calc(1rem * 9 / 5);
