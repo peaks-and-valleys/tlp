@@ -1,6 +1,7 @@
 <script lang="ts">
   import { onMount } from 'svelte';
   import { MediaQuery } from 'svelte/reactivity';
+  import Button from './Button.svelte';
 
   type Choice = 'play' | 'pause';
 
@@ -77,39 +78,42 @@
     onpause={() => (isPlaying = false)}
   ></video>
 
-  <button
-    type="button"
-    class="toggle"
-    aria-label={isPlaying ? 'Pause background video' : 'Play background video'}
-    onclick={toggle}
-  >
-    <!-- SVG icons are sourced from Tabler Icons -->
-    <svg
-      xmlns="http://www.w3.org/2000/svg"
-      width="24"
-      height="24"
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      stroke-width="1.5"
-      stroke-linecap="round"
-      stroke-linejoin="round"
-      class="icon"
-      aria-hidden="true"
+  <div class="toggle">
+    <Button
+      aria-label={isPlaying
+        ? 'Pause background video'
+        : 'Play background video'}
+      onclick={toggle}
+      --button-padding="var(--spacing-2xs)"
     >
-      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-      {#if isPlaying}
-        <path
-          d="M6 6a1 1 0 0 1 1 -1h2a1 1 0 0 1 1 1v12a1 1 0 0 1 -1 1h-2a1 1 0 0 1 -1 -1z"
-        />
-        <path
-          d="M14 6a1 1 0 0 1 1 -1h2a1 1 0 0 1 1 1v12a1 1 0 0 1 -1 1h-2a1 1 0 0 1 -1 -1z"
-        />
-      {:else}
-        <path d="M7 4v16l13 -8z" />
-      {/if}
-    </svg>
-  </button>
+      <!-- SVG icons are sourced from Tabler Icons -->
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        width="24"
+        height="24"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        class="icon"
+        aria-hidden="true"
+      >
+        <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+        {#if isPlaying}
+          <path
+            d="M6 6a1 1 0 0 1 1 -1h2a1 1 0 0 1 1 1v12a1 1 0 0 1 -1 1h-2a1 1 0 0 1 -1 -1z"
+          />
+          <path
+            d="M14 6a1 1 0 0 1 1 -1h2a1 1 0 0 1 1 1v12a1 1 0 0 1 -1 1h-2a1 1 0 0 1 -1 -1z"
+          />
+        {:else}
+          <path d="M7 4v16l13 -8z" />
+        {/if}
+      </svg>
+    </Button>
+  </div>
 {/if}
 
 <style>
@@ -130,18 +134,7 @@
     inset-block-end: var(--spacing-s);
     inset-inline-end: var(--spacing-s);
     z-index: 2;
-    padding: var(--spacing-2xs);
-    border: none;
     line-height: 0;
-    color: var(--color-text-muted);
-    background: transparent;
-    cursor: pointer;
-
-    @media (any-hover) {
-      &:hover {
-        color: var(--color-text);
-      }
-    }
 
     .icon {
       inline-size: var(--text-xl);

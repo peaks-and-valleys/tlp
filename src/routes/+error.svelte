@@ -1,6 +1,7 @@
 <script lang="ts">
   import { page } from '$app/state';
   import { resolve } from '$app/paths';
+  import Button from '#lib/components/Button.svelte';
   import HeadProperties from '#lib/components/HeadProperties.svelte';
 
   const metadata = {
@@ -52,8 +53,8 @@
     {/if}
 
     <nav>
-      <a href={resolve('')}>Go home</a>
-      <button on:click={() => history.back()}>Go back</button>
+      <Button href={resolve('')}>Go home</Button>
+      <Button onclick={() => history.back()}>Go back</Button>
     </nav>
   </div>
 </div>
@@ -82,22 +83,5 @@
     flex-wrap: wrap;
     gap: var(--spacing-m);
     margin-block-start: var(--spacing-m);
-  }
-
-  button {
-    color: var(--color-text-muted);
-    background-color: var(--color-bg);
-    border: none;
-    text-decoration: underline;
-    padding: 0;
-    line-height: 1.8;
-
-    @media (any-hover) {
-      &:hover {
-        color: var(--color-accent);
-        text-decoration: underline wavy;
-        text-decoration-color: var(--color-accent);
-      }
-    }
   }
 </style>
