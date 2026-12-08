@@ -51,6 +51,12 @@
               filter: url(#displacement);
               will-change: filter;
             }
+
+            @media (prefers-reduced-motion: reduce) {
+              .tlp-grind {
+                filter: unset;
+              }
+            }
           </style>
         </defs>
         <path
