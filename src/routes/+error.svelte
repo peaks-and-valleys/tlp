@@ -53,8 +53,18 @@
     {/if}
 
     <nav>
-      <Button href={resolve('')}>Go home</Button>
-      <Button onclick={() => history.back()}>Go back</Button>
+      <Button
+        href={resolve('')}
+        --button-padding="var(--spacing-2xs) var(--spacing-xs)"
+      >
+        Go home
+      </Button>
+      <Button
+        onclick={() => history.back()}
+        --button-padding="var(--spacing-2xs) var(--spacing-xs)"
+      >
+        Go back
+      </Button>
     </nav>
   </div>
 </div>

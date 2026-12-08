@@ -42,7 +42,8 @@
 
     @media (any-hover) {
       &:hover {
-        color: var(--color-text-highlighted);
+        color: var(--color-on-accent);
+        background: var(--color-accent);
       }
     }
   }
