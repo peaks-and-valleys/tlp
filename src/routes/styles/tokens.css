@@ -3,17 +3,20 @@
    =========================================================== */
 
 :root {
-  /* Palette: raw values. Reference the semantic tokens below instead. */
+  /* Palette: raw values. Reference the semantic tokens below instead.
+     Light grays by role: 100 highlighted, 200 base, 300 muted, 400 subtle. */
   --gray-100: oklch(0.95 0.002 246);
   --gray-200: oklch(0.88 0.005 246);
   --gray-300: oklch(0.81 0.009 246);
+  --gray-400: oklch(0.74 0.009 246);
   --gray-900: oklch(0.25 0.006 246);
   --gray-950: oklch(0.18 0.004 246);
 
   /* Color */
-  --color-text: var(--gray-100);
-  --color-text-muted: var(--gray-200);
-  --color-text-subtle: var(--gray-300);
+  --color-text-highlighted: var(--gray-100);
+  --color-text: var(--gray-200);
+  --color-text-muted: var(--gray-300);
+  --color-text-subtle: var(--gray-400);
   --color-bg: var(--gray-950);
   --color-bg-raised: var(--gray-900);
   --color-accent: var(--gray-100);
